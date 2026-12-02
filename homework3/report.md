@@ -383,8 +383,7 @@ int main() {
 | 多項式求值 (a(2)) | x = 2 | 13 | 13 |
 ### 編譯與執行指令
 
-```shell $ g++ -std=c++17 -o main main.cpp $ ./main 3 2 4 -5 2 1 0 2 3 2 4 0 a = 2x^4 - 5x^2 + 1 b = 3x^2 + 4 c (copy a) = 2x^4 - 5x^2 + 1 d (assign b) = 3x^2 + 4 a + b = 2x^4 - 2x^2 + 5 a - b = 2x^4 - 8x^2 - 3 a * b = 6x^6 - 7x^4 - 17x^2 + 4 2 a(2) = 13 
-```
+shell $ g++ -std=c++17 -o main main.cpp $ ./main 3 2 4 -5 2 1 0 2 3 2 4 0 a = 2x^4 - 5x^2 + 1 b = 3x^2 + 4 c (copy a) = 2x^4 - 5x^2 + 1 d (assign b) = 3x^2 + 4 a + b = 2x^4 - 2x^2 + 5 a - b = 2x^4 - 8x^2 - 3 a * b = 6x^6 - 7x^4 - 17x^2 + 4 2 a(2) = 13
 
 ### 結論
 
